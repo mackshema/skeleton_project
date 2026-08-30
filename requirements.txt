@@ -1,0 +1,5 @@
+mediapipe
+opencv-python
+pyside6
+pycairo
+numpy

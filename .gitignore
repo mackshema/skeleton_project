@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+osteovision/models/*.task
+osteovision/build/
+osteovision/dist/
+osteovision/screenshots/
+osteovision/recordings/
+.pytest_cache/

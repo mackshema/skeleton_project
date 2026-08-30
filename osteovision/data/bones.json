@@ -1,0 +1,156 @@
+{
+  "humerus": {
+    "latin": "Humerus",
+    "english": "Upper arm bone",
+    "group": "Upper limb",
+    "count_in_body": 2,
+    "description": "Longest bone of the upper limb. Articulates with the scapula at the glenohumeral joint and with the radius and ulna at the elbow."
+  },
+  "radius": {
+    "latin": "Radius",
+    "english": "Radius",
+    "group": "Upper limb",
+    "count_in_body": 2,
+    "description": "Lateral (thumb-side) forearm bone. Rotates around the ulna to allow the palm to turn up or down (pronation/supination)."
+  },
+  "ulna": {
+    "latin": "Ulna",
+    "english": "Ulna",
+    "group": "Upper limb",
+    "count_in_body": 2,
+    "description": "Medial (pinky-side) forearm bone. Forms the main hinge of the elbow joint with the humerus via the trochlear notch."
+  },
+  "clavicle": {
+    "latin": "Clavicula",
+    "english": "Collarbone",
+    "group": "Upper limb",
+    "count_in_body": 2,
+    "description": "S-shaped strut connecting the sternum to the scapula, holding the shoulder away from the ribcage. One of the most commonly fractured bones."
+  },
+  "scapula": {
+    "latin": "Scapula",
+    "english": "Shoulder blade",
+    "group": "Upper limb",
+    "count_in_body": 2,
+    "description": "Flat, triangular bone on the posterior ribcage. Provides the glenoid socket for the humeral head and anchors much of the shoulder musculature."
+  },
+  "metacarpal": {
+    "latin": "Ossa metacarpi",
+    "english": "Metacarpals",
+    "group": "Upper limb",
+    "count_in_body": 10,
+    "description": "The five bones of the palm in each hand, connecting the carpal bones of the wrist to the phalanges of the fingers."
+  },
+  "carpal": {
+    "latin": "Ossa carpi",
+    "english": "Carpal bones",
+    "group": "Upper limb",
+    "count_in_body": 16,
+    "description": "Eight small bones arranged in two rows forming the wrist, giving it its wide range of motion."
+  },
+  "femur": {
+    "latin": "Femur",
+    "english": "Thigh bone",
+    "group": "Lower limb",
+    "count_in_body": 2,
+    "description": "The longest, heaviest, and strongest bone in the human body. Its angled neck transmits body weight from the pelvis to the knee."
+  },
+  "patella": {
+    "latin": "Patella",
+    "english": "Kneecap",
+    "group": "Lower limb",
+    "count_in_body": 2,
+    "description": "A sesamoid bone embedded in the quadriceps tendon, protecting the knee joint and improving the leverage of the thigh muscles."
+  },
+  "tibia": {
+    "latin": "Tibia",
+    "english": "Shin bone",
+    "group": "Lower limb",
+    "count_in_body": 2,
+    "description": "The larger, medial, weight-bearing bone of the lower leg. Forms the main hinge of the knee and ankle joints."
+  },
+  "fibula": {
+    "latin": "Fibula",
+    "english": "Calf bone",
+    "group": "Lower limb",
+    "count_in_body": 2,
+    "description": "Slender lateral bone of the lower leg. Carries little body weight but stabilizes the ankle and anchors calf muscles."
+  },
+  "calcaneus": {
+    "latin": "Calcaneus",
+    "english": "Heel bone",
+    "group": "Lower limb",
+    "count_in_body": 2,
+    "description": "The largest tarsal bone, forming the heel and absorbing impact with each step."
+  },
+  "metatarsal": {
+    "latin": "Ossa metatarsi",
+    "english": "Metatarsals",
+    "group": "Lower limb",
+    "count_in_body": 10,
+    "description": "The five bones of the midfoot in each foot, connecting the tarsal bones of the ankle to the toes."
+  },
+  "tarsal": {
+    "latin": "Ossa tarsi",
+    "english": "Tarsal bones",
+    "group": "Lower limb",
+    "count_in_body": 14,
+    "description": "Seven bones forming the ankle and rear foot, including the talus and calcaneus, which transmit body weight to the ground."
+  },
+  "cranium": {
+    "latin": "Cranium",
+    "english": "Cranium",
+    "group": "Skull",
+    "count_in_body": 1,
+    "description": "The bony vault enclosing and protecting the brain, formed from eight fused cranial bones."
+  },
+  "mandible": {
+    "latin": "Mandibula",
+    "english": "Lower jaw",
+    "group": "Skull",
+    "count_in_body": 1,
+    "description": "The only mobile bone of the skull, forming the lower jaw and articulating with the temporal bone at the temporomandibular joint."
+  },
+  "cervical_vertebra": {
+    "latin": "Vertebrae cervicales",
+    "english": "Cervical vertebrae (C1-C7)",
+    "group": "Spine",
+    "count_in_body": 7,
+    "description": "The seven neck vertebrae. C1 (the atlas) and C2 (the axis) form a specialized joint allowing the head to nod and rotate."
+  },
+  "thoracic_vertebra": {
+    "latin": "Vertebrae thoracicae",
+    "english": "Thoracic vertebrae (T1-T12)",
+    "group": "Spine",
+    "count_in_body": 12,
+    "description": "The twelve chest vertebrae, each articulating with a pair of ribs to form the posterior wall of the ribcage."
+  },
+  "lumbar_vertebra": {
+    "latin": "Vertebrae lumbales",
+    "english": "Lumbar vertebrae (L1-L5)",
+    "group": "Spine",
+    "count_in_body": 5,
+    "description": "The five largest, most robust vertebrae, bearing the greatest load of any spinal segment in the lower back."
+  },
+  "sternum": {
+    "latin": "Sternum",
+    "english": "Breastbone",
+    "group": "Thorax",
+    "count_in_body": 1,
+    "description": "A flat plate at the front of the chest anchoring the rib cartilages and clavicles, protecting the heart and great vessels."
+  },
+  "rib": {
+    "latin": "Costae",
+    "english": "Ribs",
+    "group": "Thorax",
+    "count_in_body": 24,
+    "description": "Twelve curved bone pairs forming the ribcage. Ribs 1-10 attach to the sternum directly or via shared cartilage; ribs 11-12 are 'floating' and attach only to the spine."
+  },
+  "pelvis": {
+    "latin": "Pelvis",
+    "english": "Pelvis",
+    "group": "Pelvis",
+    "count_in_body": 1,
+    "description": "A bowl-shaped ring formed by the ilium, ischium, pubis, and sacrum, transferring the weight of the trunk to the lower limbs."
+  }
+}
